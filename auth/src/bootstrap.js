@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'react'; # Updated by AI Agent
 import ReactDOM from 'react-dom';
 import { createMemoryHistory, createBrowserHistory } from 'history';
 import App from './App';
